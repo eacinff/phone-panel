@@ -202,6 +202,8 @@ def worker():
                 add_step("ফোন বুট হচ্ছে… (%ds) Android VM + noVNC" % int(time.time() - started),
                          phase="waiting", pct=min(90, pct + 1))
 
+            time.sleep(4)
+
         add_step("সময় শেষ — ফোন এখনো প্রস্তুত হয়নি। আবার CONNECT চাপুন।", phase="error", pct=0)
         set_state(error="timeout")
     except Exception as e:  # noqa
