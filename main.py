@@ -96,7 +96,7 @@ def get_text(url, timeout=20):
 
 
 def json_of_repo(repo, name, branch="main"):
-    st, txt = get_text("%s/%s/%s/%s?t=%d" % (RAW, GH_USER, repo, name, int(time.time())))
+    st, txt = get_text("%s/%s/%s/%s/%s?t=%d" % (RAW, GH_USER, repo, branch, name, int(time.time())))
     if st != 200:
         return None
     try:
